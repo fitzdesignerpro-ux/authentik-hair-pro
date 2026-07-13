@@ -1,0 +1,15 @@
+{
+  "name": "@cabukaka/services",
+  "version": "0.0.0",
+  "private": true,
+  "main": "./index.ts",
+  "types": "./index.ts",
+  "dependencies": {
+    "@cabukaka/config": "workspace:*",
+    "@cabukaka/firebase": "workspace:*",
+    "@cabukaka/types": "workspace:*",
+    "@cabukaka/utils": "workspace:*",
+    "axios": "^1.16.0",
+    "firebase": "^12.13.0"
+  }
+}

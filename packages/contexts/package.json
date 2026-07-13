@@ -1,0 +1,17 @@
+{
+  "name": "@cabukaka/contexts",
+  "private": true,
+  "main": "./index.tsx",
+  "types": "./index.tsx",
+  "dependencies": {
+    "@cabukaka/hooks": "workspace:^",
+    "@cabukaka/services": "workspace:*",
+    "@cabukaka/types": "workspace:*",
+    "@cabukaka/utils": "workspace:*",
+    "react": "19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3"
+  }
+}

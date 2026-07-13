@@ -1,0 +1,92 @@
+{
+  "compilerOptions": {
+    "composite": true,
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.app.tsbuildinfo",
+    "target": "ES2022",
+    "useDefineForClassFields": true,
+    "lib": [
+      "DOM",
+      "DOM.Iterable",
+      "ES2022"
+    ],
+    "module": "ESNext",
+    "skipLibCheck": true,
+    /* Bundler & Monorepo Resolution */
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "moduleDetection": "force",
+    "noEmit": true,
+    "jsx": "react-jsx",
+    /* Strict Type-Checking Options */
+    "strict": true,
+    "noImplicitAny": true,
+    "strictNullChecks": true,
+    "strictFunctionTypes": true,
+    "strictBindCallApply": true,
+    "strictPropertyInitialization": true,
+    "noImplicitThis": true,
+    "alwaysStrict": true,
+    /* Linter Rules (TypeScript) */
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUncheckedIndexedAccess": true,
+    /* Path Mapping pour l'auto-complétion directe des packages du monorepo */
+    "paths": {
+      "@cabukaka/types": [
+        "../../packages/types/index.ts"
+      ],
+      "@cabukaka/types/*": [
+        "../../packages/types/*"
+      ],
+      "@cabukaka/services": [
+        "../../packages/services/index.ts"
+      ],
+      "@cabukaka/services/*": [
+        "../../packages/services/*"
+      ],
+      "@cabukaka/contexts": [
+        "../../packages/contexts/index.ts"
+      ],
+      "@cabukaka/contexts/*": [
+        "../../packages/contexts/*"
+      ],
+      "@cabukaka/hooks": [
+        "../../packages/hooks/index.ts"
+      ],
+      "@cabukaka/hooks/*": [
+        "../../packages/hooks/*"
+      ],
+      "@cabukaka/utils": [
+        "../../packages/utils/index.ts"
+      ],
+      "@cabukaka/utils/*": [
+        "../../packages/utils/*"
+      ],
+      "@cabukaka/config": [
+        "../../packages/config/index.ts"
+      ],
+      "@cabukaka/config/*": [
+        "../../packages/config/*"
+      ],
+      "@cabukaka/firebase": [
+        "../../packages/firebase/index.ts"
+      ],
+      "@cabukaka/firebase/*": [
+        "../../packages/firebase/*"
+      ]
+    }
+  },
+  "include": [
+    "src",
+    "../../packages/types/index.ts",
+    "../../packages/services/index.ts",
+    "../../packages/contexts/index.ts",
+    "../../packages/hooks/index.ts",
+    "../../packages/utils/index.ts",
+    "../../packages/config/index.ts",
+    "../../packages/firebase/index.ts"
+  ]
+}

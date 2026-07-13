@@ -1,0 +1,42 @@
+{
+  "compilerOptions": {
+    "module": "ESNext",
+    "moduleResolution": "bundler", // Optimisé pour Next.js/Vite/Turbo
+    "target": "ESNext",
+    "lib": [
+      "ESNext",
+      "DOM"
+    ],
+    "strict": false,
+    "composite": true, // Très important pour Turborepo
+    "declaration": true,
+    "declarationMap": true,
+    "esModuleInterop": true,
+    "isolatedModules": true,
+    // On remplace baseUrl par des chemins relatifs directs
+    "paths": {
+      "@cabukaka/types/*": [
+        "./packages/types/*"
+      ],
+      "@cabukaka/services/*": [
+        "./packages/services/*"
+      ],
+      "@cabukaka/config/*": [
+        "./packages/config/*"
+      ],
+      "@cabukaka/firebase/*": [
+        "./packages/firebase/*"
+      ],
+      "@cabukaka/hooks/*": [
+        "./packages/hooks/*"
+      ],
+        "@cabukaka/utils/*": [
+        "./packages/utils/*"
+      ],
+    }
+  },
+  "exclude": [
+    "**/node_modules",
+    "**/dist"
+  ]
+}

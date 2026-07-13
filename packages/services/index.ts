@@ -1,0 +1,12 @@
+export * from './src/authService'
+export * from './src/productService'
+export * from './src/categoryService'
+export * from './src/core/dataService'
+export * from './src/sectorService'
+export * from './src/shopService'
+export * from './src/orderService'
+export * from './src/reviewService'
+export * from './src/userService'
+export * from './src/uploadService'
+export * from './src/dashboardService'
+

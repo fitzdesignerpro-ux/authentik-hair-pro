@@ -1,0 +1,21 @@
+{
+  "name": "cabukaka",
+  "private": true,
+  "packageManager": "pnpm@9.1.0",
+  "scripts": {
+    "web": "pnpm --filter web dev",
+    "dashboard": "pnpm --filter dashboard dev",
+    "serveur": "pnpm --filter serveur dev",
+    "dev": "pnpm --recursive --parallel dev"
+  },
+  "devDependencies": {
+    "turbo": "^2.0.0",
+    "typescript": "^5.0.0"
+  },
+  "pnpm": {
+    "overrides": {
+      "@types/react": "19.2.14",
+      "@types/react-dom": "19.2.0"
+    }
+  }
+}

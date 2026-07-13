@@ -1,0 +1,9 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "rootDir": ".",
+    "declaration": true,
+    "outDir": "dist"
+  },
+  "include": ["index.ts", "src/**/*"] // On dit explicitement d'inclure index.ts et tout le contenu de src
+}

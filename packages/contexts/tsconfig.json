@@ -1,0 +1,9 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "rootDir": ".",
+    "outDir": "dist",
+    "jsx": "react-jsx" // CRUCIAL pour que le .tsx soit compilé
+  },
+  "include": ["."]
+}
